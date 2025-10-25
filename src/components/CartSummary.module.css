@@ -1,0 +1,101 @@
+/* src/components/CartSummary.module.css */
+
+.container {
+    background-color: var(--card-background);
+    padding: 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    width: 100%;
+    position: sticky;
+    top: 18px; /* Sayfa kaydırıldığında sabit kalması için */
+
+    /* Konteynerin esnek (flex) bir yapıya sahip olmasını sağlıyoruz */
+    display: flex;
+    flex-direction: column;
+    /* Konteynerin ekran yüksekliğini aşmasını engelliyoruz */
+    max-height: calc(100vh - 36px); /* Üst ve alt boşlukları hesaba kat */
+}
+
+.title {
+    margin: 0 0 12px 0;
+    font-size: 1.3rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+    /* Başlığın esnememesini sağlıyoruz */
+    flex-shrink: 0;
+}
+
+.emptyMessage {
+    color: var(--text-light);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.itemList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    /* --- YENİ EKLENEN KOD --- */
+    /* Bu bölümün dikeyde kaydırılabilir olmasını sağlıyoruz */
+    overflow-y: auto;
+    /* Bu bölümün esneyip kalan boşluğu doldurmasını sağlıyoruz */
+    flex-grow: 1;
+    /* Estetik görünüm için kaydırma çubuğuna küçük bir boşluk veriyoruz */
+    padding-right: 8px;
+    margin-right: -8px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--border-color);
+}
+
+.itemName {
+    font-weight: 600;
+}
+
+.itemModel {
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+
+.itemPrice {
+    font-weight: 700;
+    white-space: nowrap;
+    margin-left: 12px;
+}
+
+.summary {
+    margin-top: 16px;
+    border-top: 2px solid var(--text-dark);
+    padding-top: 16px;
+    /* Bu bölümün esnememesini sağlıyoruz */
+    flex-shrink: 0;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 800;
+    font-size: 1.4rem;
+}
+
+.totalLabel {
+    color: var(--text-dark);
+}
+
+.totalPrice {
+    color: var(--primary-red);
+}
+
+.summaryActions {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+    /* Bu bölümün esnememesini sağlıyoruz */
+    flex-shrink: 0;
+}

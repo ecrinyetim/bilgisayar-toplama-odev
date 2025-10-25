@@ -1,0 +1,38 @@
+/* src/App.module.css */
+.pageContainer {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.pageHeader {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.pageTitle {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin: 0;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.appContainer {
+    display: flex;
+    gap: 24px;
+}
+
+.sidebarContainer {
+    flex-shrink: 0;
+}
+
+.partsContainer {
+    flex: 1;
+}
+
+.summaryContainer {
+    width: 360px;
+    flex-shrink: 0;
+}
